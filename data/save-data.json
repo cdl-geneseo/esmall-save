@@ -26,10 +26,10 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 57.70414723434193,
+                    "lat": 79.03843742487174,
                     "line": true,
-                    "lon": -100.546875,
-                    "zoom": 4
+                    "lon": -123.04687499999999,
+                    "zoom": 3
                 },
                 "media": {
                     "caption": "Caption goes here",
@@ -44,10 +44,10 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 8.059229627200192,
+                    "lat": 55.57834467218206,
                     "line": true,
-                    "lon": -65.390625,
-                    "zoom": 4
+                    "lon": -152.578125,
+                    "zoom": 3
                 },
                 "media": {
                     "caption": "",
@@ -57,24 +57,6 @@
                 "text": {
                     "headline": "Second slide",
                     "text": "When the second slide loads, we move to a new location. The text here will describe what's noteworthy about the new location."
-                }
-            },
-            {
-                "date": "",
-                "location": {
-                    "lat": 59.712097173322924,
-                    "line": true,
-                    "lon": -139.21874999999997,
-                    "zoom": 4
-                },
-                "media": {
-                    "caption": "",
-                    "credit": "",
-                    "url": ""
-                },
-                "text": {
-                    "headline": "Third slide",
-                    "text": "The third slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
                 }
             }
         ],
