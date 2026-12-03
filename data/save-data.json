@@ -18,8 +18,8 @@
                     "url": ""
                 },
                 "text": {
-                    "headline": "Title slide",
-                    "text": "<span style='color: #ffffff;'>This will be the title slide. It will show a zoomed-out version of your image to the left. We can swap in any image we like for the one behind this text. We can also add an image above the text, but that might looked cluttered. A good example to follow is the <a href='https://storymap.knightlab.com/gigapixel/'>one on the StoryMapJS webite.</a></span>"
+                    "headline": "Choose Your Own Adventure #19 Sympathetic System",
+                    "text": "<span style='color: #ffffff;'>You’re the star of the story! Choose from three possible endings! Welcome adventurers! You have taken part in a journey to investigate your own personal sympathetic system. What will YOU do in the face of crisis? As you were led by your involuntary reactions and palpable anxiety, a painting began to emerge, reflecting the sudden impulses, rage, fear and confusion these type of violent acts can produce on the survivor. Do you fight back? Do you flee? Do you freeze? Using the controlled event of the attempted kidnapping I experienced in a public restroom, your own adventure will be revealed through the choices your sympathetic system makes.</a></span>"
                 },
                 "type": "overview"
             },
@@ -32,13 +32,13 @@
                     "zoom": 3
                 },
                 "media": {
-                    "caption": "Caption goes here",
-                    "credit": "Attribution goes here",
-                    "url": "https://cdl-geneseo.github.io/esmall-save/images/save.jpg"
+                    "caption": "",
+                    "credit": "Eliabeth Small and Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/gom1l5OmAchODu3bZS"
                 },
                 "text": {
-                    "headline": "First slide",
-                    "text": "This is the first slide. When it loads, the image at left zooms in to a specified location. The text here will describe what's noteworthy about the location we've zoomed to. Each slide can contain a different image above the text, or no image at all."
+                    "headline": "Until I save myself, I cannot save the people around me.",
+                    "text": "<p>Shortly after you sit down, someone walks in. A wave of discomfort and worry hits you and you look under the stall door. A large pair of disheveled sneakers walks by your stall, and a sudden irrational panic overwhelms you.</p><p>You wonder why.</p><p>You can’t shake the feeling that something is wrong. The feeling that there is something unnatural behind that bathroom door. But there is no rational reason to feel this. You push through the goosebumps and rapid heartbeat and exit the stall.</p>"
                 }
             },
             {
@@ -51,17 +51,17 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small",
+                    "url": "https://on.soundcloud.com/dLYFfxjwCrJHweKFzR"
                 },
                 "text": {
-                    "headline": "Second slide",
-                    "text": "When the second slide loads, we move to a new location. The text here will describe what's noteworthy about the new location."
+                    "headline": "you are pretty much on your own",
+                    "text": "<p>YOU ARE NOT ALONE, but you are on your own. There is a homeless man staring you down with empty eyes from the side of the bathroom, perpendicular to you. You hope the man is just confused and tell him that the men’s room is next door. You beeline it to the sink, hoping he will be gone by the time you are done. Suddenly he is to the left side of you, inches away from you. His hand extends to your face.</p> <p>Does your body want to fight, flight or freeze?</p>" 
                 }
             }
         ],
         "zoomify": {
-            "attribution": "Beth Small",
+            "attribution": "Elisabeth Small",
             "height": 3788,
             "path": "https://cdl-geneseo.github.io/esmall-tiles-three/",
             "width": 4459
